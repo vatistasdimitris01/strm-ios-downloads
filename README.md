@@ -4,9 +4,12 @@ STRM is an iPhone and iPad app for browsing movies and TV shows and opening them
 
 ## Download
 
-Check the [Releases](https://github.com/vatistasdimitris01/strm-ios-downloads/releases) page for published IPA builds.
+Latest published build: **1.4.0**.
 
-No verified IPA build is attached yet. A release will be published after the app has been built and tested.
+- [Download STRM 1.4.0 IPA](https://github.com/vatistasdimitris01/strm-ios-downloads/releases/download/v1.4.0/STRM.ipa)
+- [View all releases](https://github.com/vatistasdimitris01/strm-ios-downloads/releases)
+
+The IPA is unsigned and has not been verified on a physical iPhone. The About-screen change in the source repository still needs to be included in a newly built IPA.
 
 ## Install
 
