@@ -1,2 +1,41 @@
-# strm-ios-downloads
-STRM iOS download
+# STRM for iOS
+
+STRM is an iPhone and iPad app for browsing movies and TV shows and opening them through a streaming provider you configure.
+
+## Download
+
+Check the [Releases](https://github.com/vatistasdimitris01/strm-ios-downloads/releases) page for published IPA builds.
+
+No verified IPA build is attached yet. A release will be published after the app has been built and tested.
+
+## Install
+
+1. Download the latest STRM IPA from Releases.
+2. Open your sideloading app (such as SideInstaller).
+3. Import the IPA and sign it with your Apple Account.
+4. Install STRM on your device.
+
+With a free Apple Account, sideloaded apps generally need to be refreshed every 7 days.
+
+## Requirements
+
+- iPhone or iPad running iOS/iPadOS 17 or later.
+- A compatible sideloading app.
+- A TMDB Read Access Token and a supported streaming-provider URL. These can be configured in STRM.
+
+## About STRM
+
+- Movie and TV catalogue powered by TMDB.
+- Playback is handled by the provider configured by the user.
+- STRM does not host or distribute movie or TV content.
+- Availability and playback depend on the configured provider.
+
+## Credits and notices
+
+STRM includes third-party components and adapted upstream code. See the source project's third-party notices for attribution and licensing information. Removing an attribution row from the app interface does not remove applicable copyright or licence obligations.
+
+## Links
+
+- [STRM downloads](https://github.com/vatistasdimitris01/strm-ios-downloads)
+- [Developer website](https://dvatistas.vercel.app/)
+- [GitHub profile](https://github.com/vatistasdimitris01)
